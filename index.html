@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Analysis Framework · EGADE</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div>
+    <p class="eyebrow light" id="headerEyebrow">Analysis Framework · EGADE</p>
+    <h1 id="appTitle">Strategy-as-Practice (2016–2027 update)</h1>
+    <p id="headerSubtitle">EGADE Business School · Senior Research Fellowship</p>
+  </div>
+  <nav>
+    <button id="methodologyBtn" type="button">Methodology</button>
+    <button id="printBtn" type="button">Print / PDF</button>
+  </nav>
+</header>
+
+<div class="tabs" id="tabBar" role="tablist"></div>
+
+<main class="biblio-main" id="main"></main>
+
+<footer>
+  <span id="footerLeft">Jonas Lúcio Maia, PhD · jonas.maia@tec.mx</span>
+  <span id="footerRight">Analysis Framework · 2016-2027</span>
+</footer>
+
+<dialog id="methodologyDialog">
+  <form method="dialog">
+    <button type="submit" aria-label="Close">&times;</button>
+  </form>
+  <h2>Methodology &amp; scope</h2>
+  <ul>
+    <li><b>Data source:</b> Scopus CSV export (<span id="mSource">—</span>), <span id="mDocs">—</span> documents, timespan <span id="mTimespan">—</span>.</li>
+    <li><b>Analyses:</b> bibliometrix <span id="mBiblio">—</span> on R <span id="mR">—</span>.</li>
+    <li><b>Author parsing:</b> <span id="mAuMethod">—</span>.</li>
+    <li><b>Multi-author documents:</b> <span id="mMulti">—</span> of <span id="mDocs2">—</span>.</li>
+  </ul>
+  <h3>Scope &amp; cautions</h3>
+  <ul>
+    <li>Bibliometric indicators are descriptive and do not measure intrinsic quality or societal impact.</li>
+    <li>Citation counts depend on the database (Scopus) and on the extraction date.</li>
+    <li>Author disambiguation follows the source metadata; homonyms and name variants may affect top-author rankings.</li>
+    <li>Co-occurrence maps and thematic clusters are algorithm-dependent; interpret them as exploratory.</li>
+    <li>This report is an educational and analytical artefact. It is not valuation, legal, or investment advice.</li>
+  </ul>
+</dialog>
+
+<script src="data.js"></script>
+<script src="insights.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
